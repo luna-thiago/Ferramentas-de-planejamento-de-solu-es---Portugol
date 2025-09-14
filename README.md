@@ -17,7 +17,7 @@ operador de resto (`%`).
 
 ### 🔹 Fluxograma
 
-![Fluxograma Par ou Ímpar](24a7bc96-aa5e-4b7d-82ba-590283647958.png)
+![Fluxograma Par ou Ímpar]()
 
 ### 🔹 Código
 
@@ -51,7 +51,7 @@ Caso seja, o número é **quadrado perfeito**, caso contrário, **não é**.
 ### 🔹 Fluxograma
 
 ![Fluxograma Quadrado
-Perfeito](e19013ce-af8f-44ec-aa1d-291c88a3ce55.png)
+Perfeito]()
 
 ### 🔹 Código
 
